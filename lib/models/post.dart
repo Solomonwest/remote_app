@@ -13,11 +13,11 @@ class Post {
     required this.body});
 
   factory Post.fromJson(Map<String, dynamic> json){
-    return Post(userId: json['userId'], title: json['title'], body: json['body']);
+    return Post(id: json['id'], userId: json['userId'], title: json['title'], body: json['body']);
   }
 
 
-  Map<String, dynamic> tojson(){
+  Map<String, dynamic> toJson(){
     return {
       'userId': userId,
       'title' : title,

@@ -23,9 +23,9 @@ class PostRepository{
   }
   Future<Post> createPost(Post post) async{
     final response = await http.post(
-        Uri. parse('$baseUrl/post'),
+        Uri. parse('$baseUrl/posts'),
         headers: {'Content-Type': 'application/json'},
-        body: jsonEncode (post.tojson()),
+        body: jsonEncode (post.toJson()),
 
         );
 
